@@ -1,1 +1,481 @@
-﻿
+﻿fecha_cambio,timestamp_deteccion,tipo_cambio,aseguradora,hospital_nombre,estado,ciudad_municipio,nivel_anterior,nivel_nuevo,nivel_homologado_anterior,nivel_homologado_nuevo,detalle
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AMERIMED CANCUN,QUINTANA ROO,BENITO JUAREZ,,Nivel 100 - Flexible Indigo - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ABC SANTA FE,CIUDAD DE MEXICO,CUAJIMALPA DE MORELOS,,Nivel 100 - Premium - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ABC OBSERVATORIO,CIUDAD DE MEXICO,ALVARO OBREGON,,Nivel 100 - Premium - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REAL SAN JOSE,JALISCO,ZAPOPAN,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL REYNOSA,TAMAULIPAS,REYNOSA,,Nivel 200 - Flexible Indigo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA CUMBRES,NUEVO LEON,GARCIA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE HERMOSILLO,SONORA,HERMOSILLO,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL INN SUR,DISTRITO FEDERAL,ALVARO OBREGON,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REAL SAN JOSE VALLE REAL,JALISCO,ZAPOPAN,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC BERNARDETTE,JALISCO,GUADALAJARA,,Nivel 200 - Flexible Indigo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL INFANTIL PRIVADO,DISTRITO FEDERAL,BENITO JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA ALTAGRACIA,GUANAJUATO,LEON,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LOMAS DE SAN LUIS INTERNACIONAL,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA DEL PARQUE (CHIHUAHUA),CHIHUAHUA,CHIHUAHUA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA SUR,Ciudad de Mexico,TLALPAN,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,DOCTORS HOSPITAL,NUEVO LEON,MONTERREY,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AZURA CANCUN,QUINTANA ROO,BENITO JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL INN UNIVERSIDAD,CIUDAD DE MEXICO,BENITO JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL ALTA ESPECIALIDAD,NUEVO LEON,MONTERREY,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BENEFICENCIA ESPAÑOLA (PUEBLA),PUEBLA,PUEBLA,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA MIA,MEXICO,LERMA,,Nivel 200 - Platino - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO FLORENCIA,MEXICO,TOLUCA,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MIT,JALISCO,ZAPOPAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO EXCEL,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE QUERETARO,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO QUIRURGICO ANGELOPOLIS,PUEBLA,SAN ANDRES CHOLULA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ARANDA DE LA PARRA,GUANAJUATO,LEON,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC LEON,GUANAJUATO,LEON,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CORPORATIVO HOSPITAL SATELITE,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL HISPANO SUR,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA TLANEPANTLA,MEXICO,TLALNEPANTLA DE BAZ,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA VERACRUZ,VERACRUZ,VERACRUZ,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VIVO JARDIN BICENTENARIO,MEXICO,NEZAHUALCOYOTL,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA SAN LUIS POTOSI,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC  PUEBLA,PUEBLA,SAN ANDRES CHOLULA,,Nivel 300 - Flexible Ambar - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL CONCHITA,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA CENTRO,DISTRITO FEDERAL,CUAUHTEMOC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA LUNA PARC,MEXICO,CUAUTITLAN IZCALLI,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDIMAC TLALNEPANTLA,MEXICO,TLALNEPANTLA DE BAZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL SALTILLO,COAHUILA,SALTILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL SAN NICOLAS,NUEVO LEON,SAN NICOLAS DE LOS GARZA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JAVIER,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL BITE MEDICA,DISTRITO FEDERAL,ALVARO OBREGON,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VIVO PARADOR AZTECA,MEXICO,ECATEPEC,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDYARTHROS SURGERY CENTER,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA LOMAS VERDES,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES VILLAHERMOSA,TABASCO,CENTRO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE LAS AMERICAS,YUCATAN,MERIDA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA AGUASCALIENTES,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL HISPANO AMERICANO,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA CIUDAD JUAREZ,CHIHUAHUA,JUAREZ,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL H+ QUERETARO,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA CHIHUAHUA,CHIHUAHUA,CHIHUAHUA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL BETANIA,PUEBLA,PUEBLA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO ESPAÑOL,COAHUILA,TORREON,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA QUERETARO,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL UPAEP (PUEBLA),PUEBLA,PUEBLA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA HOSPITAL SUR,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DALINDE,CIUDAD DE MEXICO,CUAUHTEMOC,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA MORELIA,MICHOACAN,MORELIA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CHRISTUS MUGUERZA CLINICA VIDRIERA,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL INN CHAPULTEPEC,DISTRITO FEDERAL,CUAUHTEMOC,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA MERIDA,YUCATAN,MERIDA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REBREN,DURANGO,DURANGO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA BIOMATERNA,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE ZAMORA,MICHOACAN,ZAMORA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MAR CHARBEL HOSPITAL,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA HOSPITAL KALITEA,SONORA,NOGALES,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CENTRO MEDICO IRAPUATO,GUANAJUATO,IRAPUATO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL INFANTIL TELETON DE ONCOLOGIA,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Ambar,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO DE AGUASCALIENTES,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CAMI,CIUDAD DE MEXICO,VENUSTIANO CARRANZA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LATINOAMERICANO,SONORA,AGUA PRIETA,,Nivel 300 - Flexible Cuarzo,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL POLAR SAN ANTONIO,Mexico,TULTITLAN,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN AGUSTIN,ZACATECAS,GUADALUPE,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MIG,DISTRITO FEDERAL,GUSTAVO A MADERO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEMORIAL,MICHOACAN,MORELIA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL UNIDAD MEDICA LA PURISIMA,SONORA,CAJEME,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO Z CRUZ (SUCURSAL SABINA),COAHUILA,SABINAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE TEXCOCO,MEXICO,TEXCOCO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,POLICLINICA OPTIMA,PUEBLA,TEZIUTLAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA MEXICO,COAHUILA,PIEDRAS NEGRAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,INTERMEDICA,HIDALGO,PACHUCA DE SOTO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE TOLUCA,MEXICO,METEPEC,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ARBOLEDAS,JALISCO,ZAPOPAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE GINECOLOGIA Y OBSTETRICIA GINEQUITO,NUEVO LEON,MONTERREY,,Nivel 400 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE LA PAZ,DURANGO,DURANGO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO QUIRURGICO RIO CONSULADO,DISTRITO FEDERAL,AZCAPOTZALCO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DEL ANGEL,MORELOS,CUAUTLA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,UNIDAD MEDICA LOMAS PROVIDENCIA,JALISCO,GUADALAJARA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,COSCAMI,QUERETARO,SAN JUAN DEL RIO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ATENAS,MEXICO,TEXCOCO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FUTURA,MEXICO,TEXCOCO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE SATELITE,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 400 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VERSALLES,JALISCO,GUADALAJARA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,GRUPO MEDICO DE MERIDA (PENSIONES),YUCATAN,MERIDA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES XALAPA,VERACRUZ,XALAPA,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN RAFAEL,MEXICO,CUAUTITLAN IZCALLI,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,VIAMEDICA,CAMPECHE,CARMEN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN SERAFIN,JALISCO,TLAJOMULCO DE ZU#IGA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DIOMED,DISTRITO FEDERAL,MIGUEL HIDALGO,,Nivel 100 - Premium - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PUEBLA,PUEBLA,PUEBLA,,Nivel 100 - Platino - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MOSCATI DE QUERETARO,QUERETARO,QUERETARO,,Nivel 100 - Platino - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITEN RIVIERA MAYA,QUINTANA ROO,SOLIDARIDAD,,Nivel 100 - Flexible Cuarzo - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SHARP MAZATLAN,SINALOA,MAZATLAN,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA CUMBRES,CHIHUAHUA,CHIHUAHUA,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PRIVADO SAN JOSE DE CIUDAD OBREGON,SONORA,CAJEME,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES MEDICAS DE LA SALUD,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICA CAMPESTRE,GUANAJUATO,LEON,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES MEXICO,DISTRITO FEDERAL,MIGUEL HIDALGO,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES SAN LUIS POTOSI,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTANDER,TAMAULIPAS,REYNOSA,,Nivel 200 - Flexible Indigo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AIR,TABASCO,CENTRO,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL COUNTRY 2000,JALISCO,GUADALAJARA,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES CUAUHTEMOC,CHIHUAHUA,CUAUHTEMOC,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES CHIHUAHUA,CHIHUAHUA,CHIHUAHUA,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC AGUASCALIENTES NORTE,AGUASCALIENTES,AGUASCALIENTES,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC PERIFERICO SUR,DISTRITO FEDERAL,COYOACAN,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE SONORA,SONORA,NOGALES,,Nivel 200 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA MARINA,JALISCO,PUERTO VALLARTA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PUNTA MEDICA,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ALMATER,BAJA CALIFORNIA,MEXICALI,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAN ANGEL INN SATELITE,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA RIVIERA,NAYARIT,BAHIA DE BANDERAS,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES METROPOLITANO,DISTRITO FEDERAL,CUAUHTEMOC,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE ESPECIALIDADES,CHIHUAHUA,JUAREZ,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN DIEGO,MORELOS,CUERNAVACA,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ESPAÑOL,CIUDAD DE MEXICO,MIGUEL HIDALGO,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC SAN MIGUEL DE ALLENDE,GUANAJUATO,ALLENDE,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FATIMA,SINALOA,AHOME,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES PUEBLA,PUEBLA,PUEBLA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AQUA PUEBLA,PUEBLA,SAN ANDRES CHOLULA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CIMA (HERMOSILLO),SONORA,HERMOSILLO,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA SANTA FE,CIUDAD DE MEXICO,ALVARO OBREGON,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES LEON,GUANAJUATO,LEON,,Nivel 200 - Flexible Ambar - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DEL CARMEN,JALISCO,GUADALAJARA,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES ACOXPA,Ciudad de Mexico,TLALPAN,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICA SAN ISIDRO,MEXICO,METEPEC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDIMAC GUANAJUATO,GUANAJUATO,GUANAJUATO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL TIERRA SANTA,TAMAULIPAS,REYNOSA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA ROSA DE LIMA,BAJA CALIFORNIA,ENSENADA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES,TAMAULIPAS,NUEVO LAREDO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MILLENIUM MEDICAL CENTER,VERACRUZ,BOCA DEL RIO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BENEFICENCIA ESPAÑOLA (HIDALGO),HIDALGO,PACHUCA DE SOTO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VICTORIA MEDICAL CENTER,MICHOACAN,MORELIA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO DE UROLOGIA AVANZADA DEL NORESTE,NUEVO LEON,SAN PEDRO GARZA GARCIA,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,QUIRURGICA DEL SUR,QUINTANA ROO,BENITO JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC TAMPICO,TAMAULIPAS,TAMPICO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SIENA DEL MORAL,GUANAJUATO,LEON,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDIMAC ECATEPEC,MEXICO,ECATEPEC,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CESAT,CAMPECHE,CARMEN,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,DOCTORS EAST,NUEVO LEON,GUADALUPE,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES CLINICA LONDRES,DISTRITO FEDERAL,CUAUHTEMOC,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES ROMA,DISTRITO FEDERAL,CUAUHTEMOC,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTENARIO HOSPITAL MIGUEL HIDALGO,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA MARIA CHAPALITA,JALISCO,ZAPOPAN,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO GUADALUPANO DE CELAYA,GUANAJUATO,CELAYA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE COLIMA,COLIMA,COLIMA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REAL SAN LUCAS,JALISCO,TEPATITLAN DE MORELOS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CENTRO MEDICO ALTEÑO,JALISCO,TEPATITLAN DE MORELOS,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAN JOSE,CIUDAD DE MEXICO,BENITO JUAREZ,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA GUADALAJARA,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO INTERNACIONAL DE MATAMOROS,TAMAULIPAS,MATAMOROS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL Y CLINICA OCA,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL Y CENTRO DE ESPECIALIDADES MEDICO QUIRURGICAS,TAMAULIPAS,MATAMOROS,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CENTER VISTA HERMOSA,MORELOS,CUERNAVACA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES MOCEL,DISTRITO FEDERAL,MIGUEL HIDALGO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JARDINES,JALISCO,ZAPOPAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REGIONAL DEL RIO,TAMAULIPAS,REYNOSA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDIMAC CUEMANCO,CIUDAD DE MEXICO,TLALPAN,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC AGUASCALIENTES SUR,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN DIEGO DE ALCALA,SONORA,HERMOSILLO,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES LINDAVISTA,DISTRITO FEDERAL,GUSTAVO A MADERO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO CELAYA,GUANAJUATO,CELAYA,,Nivel 300 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL INGLES,COAHUILA,PIEDRAS NEGRAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MAC INTERLOMAS,MEXICO,HUIXQUILUCAN,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES MORELIA,MICHOACAN,MORELIA,,Nivel 300 - Flexible Indigo - Nivel A,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAN LUCAS HOSPITAL,CHIAPAS,TUXTLA GUTIERREZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,D MARIA,VERACRUZ,VERACRUZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL TERRANOVA,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DE QUERETARO,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CARDIOLOGICA AGUASCALIENTES,AGUASCALIENTES,AGUASCALIENTES,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO PUERTA DE HIERRO COLIMA,COLIMA,COLIMA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAN JORGE HOSPITAL,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL INN PATRIOTISMO,DISTRITO FEDERAL,BENITO JUAREZ,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN FELIPE DE JESUS,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE LA MUJER Y EL NIÑO,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BENEFICENCIA ESPAÑOLA (SAN LUIS POTOSI),SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BENEFICENCIA ESPAÑOLA (TAMPICO),TAMAULIPAS,TAMPICO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEXICO AMERICANO,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO PUERTA DE HIERRO SUR,JALISCO,TLAJOMULCO DE ZÚ#IGA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA QUIRURGICA DE LA CONCEPCION,COAHUILA,SALTILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CERACOM,TABASCO,CENTRO,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JORGE,DURANGO,DURANGO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES SANTA MONICA,DISTRITO FEDERAL,MIGUEL HIDALGO,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE ESPECIALISTAS,COAHUILA,PIEDRAS NEGRAS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO LA LUZ,MICHOACAN,MORELIA,,Nivel 400 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO HENRI DUNANT,MORELOS,CUERNAVACA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE MONCLOVA,COAHUILA,MONCLOVA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITARIA,NUEVO LEON,GENERAL ESCOBEDO,,Nivel 400 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES LOMAS,MEXICO,HUIXQUILUCAN,,Nivel 100 - Premium - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,ASOCIACION CENTRO MEDICO JURICA,QUERETARO,QUERETARO,,Nivel 100 - Flexible Indigo - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DEL PEDREGAL,Ciudad de Mexico,LA MAGDALENA CONTRERAS,,Nivel 100 - Premium - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES QUERETARO CENTRO SUR,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE CELAYA,GUANAJUATO,CELAYA,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC IRAPUATO,GUANAJUATO,IRAPUATO,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FARO DEL MAYAB,YUCATAN,MERIDA,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO PUERTA DE HIERRO ZAPOPAN,JALISCO,ZAPOPAN,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BENEFICENCIA ESPAÑOLA (VERACRUZ),VERACRUZ,VERACRUZ,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES CD. JUAREZ,CHIHUAHUA,JUAREZ,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DEL NOROESTE(HERMOSILLO),SONORA,HERMOSILLO,,Nivel 200 - Flexible Indigo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO MAC CELAYA,GUANAJUATO,CELAYA,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES UNIVERSIDAD,DISTRITO FEDERAL,BENITO JUAREZ,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITEN CANCUN,QUINTANA ROO,BENITO JUAREZ,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DEL PRADO (TIJUANA),BAJA CALIFORNIA,TIJUANA,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL HMG COYOACAN,DISTRITO FEDERAL,COYOACAN,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ZAMBRANO HELLION,NUEVO LEON,SAN PEDRO GARZA GARCIA,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES MONTERREY,NUEVO LEON,SAN PEDRO GARZA GARCIA,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DE TIJUANA,BAJA CALIFORNIA,TIJUANA,,Nivel 200 - Flexible Ambar - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SWISS HOSPITAL,NUEVO LEON,MONTERREY,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VELMAR,BAJA CALIFORNIA,ENSENADA,,Nivel 200 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES ANDARES,JALISCO,ZAPOPAN,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC LOS MOCHIS,SINALOA,AHOME,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL GALENIA,QUINTANA ROO,BENITO JUAREZ,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES CULIACAN,SINALOA,CULIACAN,,Nivel 200 - Flexible Ambar - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,BLUE MEDICAL NET,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL H + LOS CABOS,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAINT LUKES MEDICAL CENTER,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN PIAGO TOLUCA,MEXICO,TOLUCA,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL BUENA VISTA,JALISCO,SAN JUAN DE LOS LAGOS,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC LA VIGA,CIUDAD DE MEXICO,IZTAPALAPA,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO DEL CARMEN DE ENSENADA,BAJA CALIFORNIA,ENSENADA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MAZATLAN ALHMA SERVICIOS HOSPITALARIOS,SINALOA,MAZATLAN,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CMQ CENTRO,JALISCO,PUERTO VALLARTA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO CEMSI CHAPULTEPEC,SINALOA,CULIACAN,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DE TAMPICO,TAMAULIPAS,TAMPICO,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE LA FAMILIA DE GRUPO MAC,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES SAN FRANCISCO DE ASIS DE GUADALAJARA,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AMERIMED PLAYA DEL CARMEN,QUINTANA ROO,SOLIDARIDAD,,Nivel 300 - Flexible Ambar - Nivel A,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE MERIDA,YUCATAN,MERIDA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO DE ESPECIALIDADES DE LA MUJER,CHIHUAHUA,CUAUHTEMOC,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANGELES DE TORREON,COAHUILA,TORREON,,Nivel 300 - Flexible Indigo - Nivel A,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE NAVOJOA,SONORA,NAVOJOA,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VICTORIA LA SALLE,TAMAULIPAS,VICTORIA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO FLORENCE,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,COSTAMED (COZUMEL),QUINTANA ROO,COZUMEL,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRAL DE ESPECIALIDADES MEDICAS,BAJA CALIFORNIA SUR,LA PAZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO OSSIS,NUEVO LEON,SAN PEDRO GARZA GARCIA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,NUEVA CLINICA SANTA MARIA,SINALOA,CULIACAN,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO PUERTA DE HIERRO TEPIC,NAYARIT,TEPIC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO ESPIRITU SANTO,QUERETARO,TEQUISQUIAPAN,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO ARANDAS SAN MARTIN,JALISCO,ARANDAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA INTEGRAL,GUANAJUATO,SALAMANCA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL (MEXICALI),BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LA ASCENCION DE COCULA,JALISCO,COCULA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA DEL PORTAL,CHIHUAHUA,JUAREZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SUR CORPORATIVO,GUERRERO,CHILPANCINGO DE LOS BRAVO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CORE MEDICAL & SURGERY CENTER,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CLUB DE LEONES,COAHUILA,TORREON,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA ARCE QUIÑONES,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,EXCIMER LASER DE SALTILLO,COAHUILA,SALTILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SAN JUAN BOSCO,VERACRUZ,POZA RICA DE HIDALGO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL HUMANITAS,TLAXCALA,TLAXCALA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICA TULANCIGO,HIDALGO,TULANCINGO DE BRAVO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ARANDA DE LA PARRA PUERTO INTERIOR,GUANAJUATO,SILAO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE TORREON,COAHUILA,TORREON,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA SANTA MARIA,HIDALGO,TULANCINGO DE BRAVO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FARALLON,GUERRERO,ACAPULCO DE JUAREZ,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,UNIDAD HOSPITALARIA LA PAZ,PUEBLA,PUEBLA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REFORMA (IGUALA),GUERRERO,IGUALA DE LA INDEPENDENCIA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO QUIRURGICO ECHAURI,COLIMA,MANZANILLO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,AMERICAS HOSPITAL,JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES EL ANGEL,MICHOACAN,URUAPAN,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO METROPOLITANO,SAN LUIS POTOSI,CIUDAD VALLES,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AZURA ROMA CONDESA,CIUDAD DE MEXICO,CUAUHTEMOC,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MATERNIDAD SAN GERARDO,SONORA,CAJEME,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA SAN MIGUEL DE COZUMEL,QUINTANA ROO,COZUMEL,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DEL SOL,CHIHUAHUA,JUAREZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAY,VERACRUZ,COATZACOALCOS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ANDALUCIA,COAHUILA,TORREON,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA ZURICH,MEXICO,NAUCALPAN DE JUAREZ,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,LASER OFTALMICO,JALISCO,GUADALAJARA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAN FRANCISCO DE VERACRUZ,VERACRUZ,VERACRUZ,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO MUÑOA - DIAGNOSCENTRO,CHIAPAS,TUXTLA GUTIERREZ,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA SAN JUAN,AGUASCALIENTES,AGUASCALIENTES,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DELICIAS,CHIHUAHUA,DELICIAS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRAL DE APIZACO,TLAXCALA,APIZACO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE LA MUJER DE CHIHUAHUA,CHIHUAHUA,CHIHUAHUA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DEL VALLE DE TEXCOCO,MEXICO,TEXCOCO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LA ROSITA,COAHUILA,SALTILLO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,PABLO NERUDA HOSPITAL,JALISCO,ZAPOPAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CABORCA CENTRO MEDICO,SONORA,CABORCA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES DE MONCLOVA,COAHUILA,MONCLOVA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA HOSPITAL FORTALEZA,CHIHUAHUA,DELICIAS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL BELLAVISTA DE CUERNAVACA,MORELOS,CUERNAVACA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA CARRANZA,QUINTANA ROO,OTHON P BLANCO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE DIAGNOSTICO DEL GUADIANA,DURANGO,DURANGO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO Y CLINICA CAMPECHE,CAMPECHE,CAMPECHE,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN FRANCISCO DE ASIS,TLAXCALA,APIZACO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL NARVAEZ,COAHUILA,ACUNA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL NUCLEO MED,CHIHUAHUA,JUAREZ,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITEN VALLARTA,JALISCO,PUERTO VALLARTA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,INSTITUTO MEXICANO DE TRANSPLANTES,MORELOS,CUERNAVACA,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,UNIDAD MEDICA INTEGRAL LOS CABOS,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,JOYA MEDICA MOMENTUM,QUERETARO,QUERETARO,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITEN SAN JOSE DEL CABO,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PLAYAMED CANCUN,QUINTANA ROO,BENITO JUAREZ,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO SUR SONORA,SONORA,CAJEME,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AMERICAN MEDICAL (AMC),BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL POLIPLAZA,CHIHUAHUA,JUAREZ,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA CANCUN,QUINTANA ROO,BENITO JUAREZ,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDIMAC MERIDA,YUCATAN,MERIDA,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,STAR MEDICA PEDREGAL,CIUDAD DE MEXICO,TLALPAN,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA CARDIOMED,BAJA CALIFORNIA,ENSENADA,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,NEWCITY HOSPITAL,BAJA CALIFORNIA,TIJUANA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,FATIMA CLINICA,MICHOACAN,LAZARO CARDENAS,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO LICONA,SONORA,HERMOSILLO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA GUADALUPANA,COLIMA,COLIMA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DEL MAR DE MAZATLAN,SINALOA,MAZATLAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,TORRE MEDICA MEDICOS MILITARES ESPECIALISTAS,ZACATECAS,GUADALUPE,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO DE CIRUGIA GENERAL SAN JOSE,COAHUILA,PIEDRAS NEGRAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRAL MEDICA QUIRURGICA,SINALOA,MAZATLAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,ONCOLOGIA Y ESPECIALIDADES,NUEVO LEON,MONTERREY,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO HOSPITALARIO UNION,COLIMA,VILLA DE ALVAREZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DEL SOCORRO,SONORA,NOGALES,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL OLIMED,SAN LUIS POTOSI,SAN LUIS POTOSI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICA DE LA CIIUDAD (CULIACAN),SINALOA,CULIACAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA PANAMERICANA,CHIHUAHUA,CHIHUAHUA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAN ANGEL ESPECIALIDADES,TAMAULIPAS,NUEVO LAREDO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CEMA (ORTOPEDIA Y TRAUMATOLOGIA),HIDALGO,SAN AGUSTIN TLAXIACA,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REFORMA (OAXACA),OAXACA,OAXACA DE JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ELIPSE PUEBLA,PUEBLA,PUEBLA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN LUCAS,OAXACA,OAXACA DE JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO CAMPECHE,CAMPECHE,CAMPECHE,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MONTECARLO,CHIAPAS,TUXTLA GUTIERREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA MARGARITA (SONORA),SONORA,SAN LUIS RIO COLORADO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA ROSA DE VITERBO,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA FE MEMORIAL,JALISCO,TEPATITLAN DE MORELOS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO GENOVA,GUANAJUATO,IRAPUATO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,TORRE MEDICA DE IRAPUATO,GUANAJUATO,IRAPUATO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO QUIRURGICO DE CELAYA,GUANAJUATO,CELAYA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE LOS MOCHIS,SINALOA,AHOME,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDASIST VALLARTA,JALISCO,PUERTO VALLARTA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SANTA TERESA (SALTILLO),COAHUILA,SALTILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ROJAS,CHIAPAS,TUXTLA GUTIERREZ,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SOMAPLUS,MICHOACAN,TARIMBARO,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA INSURGENTES HOSPITAL,GUANAJUATO,IRAPUATO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL GUADALAJARA,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA HOSPITAL SANTA CATALINA DE TECATE,BAJA CALIFORNIA,TECATE,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HUMAN HOSPITAL SALTILLO,COAHUILA,SALTILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA SAN MIGUEL DE ALLENDE,GUANAJUATO,San Miguel de Allende,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CEM,YUCATAN,MERIDA,,Nivel 300 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SAINT MARIE DE MONCLOVA,COAHUILA,MONCLOVA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDISCIN,SAN LUIS POTOSI,CIUDAD VALLES,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL NUESTRA SEÑORA DE GUADALUPE,TABASCO,CENTRO,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANTONIO,JALISCO,CHAPALA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA MARGARITA (JALISCO),JALISCO,GUADALAJARA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICA EBOR,QUERETARO,SANTIAGO DE QUERETARO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO TUXPAN,VERACRUZ,TUXPAN,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,COZUMEL INTERNATIONAL CLINIC,QUINTANA ROO,COZUMEL,,Nivel 300 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO CABO SAN LUCAS,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL INNOVA MEDICA,MICHOACAN,MORELIA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO QUIRURGICO SAN RAFAEL,NAYARIT,TEPIC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CRUZ ROJA TIJUANA,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA CECILIA,JALISCO,ZAPOTLAN EL GRANDE,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO MADERO,CHIHUAHUA,NUEVO CASAS GRANDES,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTE,DURANGO,DURANGO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SANTA LUCIA (GUERRERO),GUERRERO,ACAPULCO DE JUAREZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAME CHALCO,MEXICO,CHALCO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEDICO DE ESPECIALIDADES MAYO,VERACRUZ,COATZACOALCOS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANGEL (GUANAJUATO),GUANAJUATO,SAN JOSE ITURBIDE,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DEL CARMEN (PUEBLA),PUEBLA,TEHUACAN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DEL CARMEN (TABASCO),TABASCO,CARDENAS,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REAL DE MINAS,ZACATECAS,FRESNILLO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA GENESIS,TAMAULIPAS,RIO BRAVO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SAN JUAN BAUTISTA,OAXACA,SAN JUAN BAUTISTA TUXTEPEC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL COVADONGA CORDOBA,VERACRUZ,CORDOBA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA UNIVERSIDAD,TAMAULIPAS,TAMPICO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC BOCA DEL RIO,VERACRUZ,BOCA DEL RIO,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE NUEVO LAREDO,TAMAULIPAS,NUEVO LAREDO,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MORELOS,MORELOS,CUERNAVACA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FRAY JUAN DE SAN MIGUEL,MICHOACAN,URUAPAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL VOSSAN,CAMPECHE,CAMPECHE,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DEL NOROESTE(SAN LUIS RC),SONORA,SAN LUIS RIO COLORADO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LA LUZ,GUANAJUATO,LEON,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA NAZARETH,QUINTANA ROO,BENITO JUAREZ,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LA CARLOTA,NUEVO LEON,MONTEMORELOS,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL EJEZA,COAHUILA,ACUNA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DUBLAN,CHIHUAHUA,NUEVO CASAS GRANDES,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE (VERACRUZ),VERACRUZ,POZA RICA DE HIDALGO,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRAL GINECO-OBSTETRICA,PUEBLA,PUEBLA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SAN LUIS,VERACRUZ,VERACRUZ,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL FAUSTO DAVILA,VERACRUZ,POZA RICA DE HIDALGO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PRIVADO MAGALLANES,GUERRERO,ACAPULCO DE JUAREZ,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SEMEDIS,VERACRUZ,COATZACOALCOS,,Nivel 400 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO HUERTA,VERACRUZ,CORDOBA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL E RIVERA MAGALLON,SONORA,MAGDALENA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CONCORDIA,VERACRUZ,ORIZABA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO PEÑARRIETA DAHER,VERACRUZ,COATZACOALCOS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA HOSPITAL SANTA ELENA,ZACATECAS,ZACATECAS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITEN CABO SAN LUCAS,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 100 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MORELIA MEDICA CENTER,MICHOACAN,LAZARO CARDENAS,,Nivel 200 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE GUAYMAS,SONORA,GUAYMAS,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL AMERIMED COZUMEL,QUINTANA ROO,COZUMEL,,Nivel 200 - Flexible Cuarzo - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PLAYAMED PLAYA DEL CARMEN,QUINTANA ROO,SOLIDARIDAD,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE ESPECIALIDADES,BAJA CALIFORNIA SUR,LOS CABOS,,Nivel 200 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC SANTA FE,CIUDAD DE MEXICO,CUAJIMALPA DE MORELOS,,Nivel 200 - Platino - Nivel A,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,AR HOSPITALES GUASAVE,Sinaloa,Guasave,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL JOYA PLAYA DEL CARMEN,Quintana Roo,SOLIDARIDAD,,Nivel 200 - Platino - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL NOVA,Nuevo Leon,SAN NICOLAS DE LOS GARZA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SIMNSA INTERNACIONAL,Baja California,TIJUANA,,Nivel 200 - Flexible Indigo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ROYAL CARE,GUERRERO,IGUALA DE LA INDEPENDENCIA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,UNIDAD MEDICO QUIRURGICA MIGOO,SONORA,SAN LUIS RIO COLORADO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE ZACAPU,MICHOACAN,ZACAPU,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO HOSPITALARIO SAN ANGEL,TAMAULIPAS,RIO BRAVO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL QUIRURGICO GRANIEL,TABASCO,COMALCALCO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAN JOSE DE GOMEZ PALACIO DURANGO,DURANGO,GOMEZ PALACIO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MAC TIJUANA,BAJA CALIFORNIA,TIJUANA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO AMERICANO,YUCATAN,PROGRESO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL COVADONGA BOCA DEL RIO,VERACRUZ,Boca del Rmo,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ZARZA,VERACRUZ,COATZACOALCOS,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA CRISTAL,VERACRUZ,VERACRUZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,POLICLINICA TUXPAN,VERACRUZ,TUXPAN,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO REBECA,VERACRUZ,ORIZABA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE JESUS,TLAXCALA,HUAMANTLA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL MEXICO AMERICANO (NUEVO LAREDO),TAMAULIPAS,NUEVO LAREDO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE (AGUA PRIETA),SONORA,AGUA PRIETA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN JOSE DE CABORCA,SONORA,CABORCA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO GUADALUPANO,SONORA,HUATABAMPO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO LOURDES,SONORA,NAVOJOA,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAN JOSE DE VALLES CIUDAD,SAN LUIS POTOSI,CIUDAD VALLES,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,COSTAMED (PLAYA DEL CARMEN),QUINTANA ROO,SOLIDARIDAD,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,"COSTAMED TULUM,",QUINTANA ROO,TULUM,,Nivel 300 - Flexible Cuarzo - Nivel B,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE TULUM,QUINTANA ROO,TULUM,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE ESPECIALIDADES MONTE SINAI,PUEBLA,HUAUCHINANGO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA MEDICA QUIRURGICA HUATULCO,OAXACA,SANTA MARIA HUATULCO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAN VICENTE,OAXACA,JUCHITAN DE ZARAGOZA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO MEDICO QUIRURGICO DE LOS ALTOS,JALISCO,TEPATITLAN DE MORELOS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL LA CAMPIÑA,HIDALGO,ZAPOTLAN DE JUAREZ,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA DE ESPECIALIDADES TELOLOAPAN,GUERRERO,TELOLOAPAN,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO SEMMA,COAHUILA,MONCLOVA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO Z CRUZ (SUCURSAL MUZQUIZ),COAHUILA,MUZQUIZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA AMISTAD/ SERVICIOS HOSPITALARIOS DEL NORTE,COAHUILA,TORREON,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,LASER OFTALMICO DE JUAREZ,CHIHUAHUA,JUAREZ,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO Y MATERNIDAD SAN JOSE,CHIHUAHUA,CUAUHTEMOC,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO BONILLA,CHIAPAS,SAN CRISTOBAL DE LAS CASAS,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SANTA MARIA,BAJA CALIFORNIA,SAN QUINTIN,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL BONANOVA,BAJA CALIFORNIA,PLAYAS DE ROSARITO,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL DE LAS CALIFORNIAS,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL SAN ANDRES,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA FEM,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,UNIDAD MEDICA AMBULATORIA ALMATER,BAJA CALIFORNIA,MEXICALI,,Nivel 300 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,AMERIMED MERIDA,YUCATAN,MERIDA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL ESCANDON,CIUDAD DE MEXICO,MIGUEL HIDALGO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CRUZ ROJA MEXICANA POLANCO,CIUDAD DE MEXICO,MIGUEL HIDALGO,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SANTA MARIA,NAYARIT,TEPIC,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL CARDIOLOGIA SANTA MONICA,SONORA,CAJEME,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,GREEN CARE,COAHUILA,TORREON,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA HOSPITAL LEIZA,MICHOACAN,ZACAPU,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CORPORATIVO HOSPITAL MB,MEXICO,TLALNEPANTLA DE BAZ,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PROVIDENCIAL VICTORIA,TAMAULIPAS,VICTORIA,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANTE HES HOSPITAL DE ESPECIALIDADES,Tlaxcala,XICOHTZINGO,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL REFORMA (DURANGO),DURANGO,DURANGO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,MEDICA DE LA CIUDAD GUADALAJARA,JALISCO,GUADALAJARA,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SANTO DOMINGO,CAMPECHE,CARMEN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE XALAPA,VERACRUZ,XALAPA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO REGIONAL,VERACRUZ,TIERRA BLANCA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO SANTA ELENA,VERACRUZ,POZA RICA DE HIDALGO,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA MADISON,VERACRUZ,COATZACOALCOS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL COVADONGA ORIZABA,VERACRUZ,ORIZABA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL METROPOLITANO,VERACRUZ,MINATITLAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SANTA TERESA (VALLE HERMOSO),TAMAULIPAS,VALLE HERMOSO,,Nivel 400 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL PLAZA INTERNACIONAL,TAMAULIPAS,REYNOSA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CLINICA SAN AGUSTIN,TABASCO,CARDENAS,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO DE GUASAVE,Sinaloa,GUASAVE,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL GUADALUPANO UPAEP,PUEBLA,TEZIUTLAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,SANATORIO SAGRADO CORAZON DE TEHUACAN,PUEBLA,TEHUACAN,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO SAN MATEO,NUEVO LEON,MONTEMORELOS,,Nivel 400 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL METROPOLITANO DEL SUR,CHIAPAS,TAPACHULA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL POLICLINICA OPTIMA XALAPA,VERACRUZ,XALAPA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
