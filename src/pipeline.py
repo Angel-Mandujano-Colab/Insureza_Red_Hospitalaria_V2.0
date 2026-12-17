@@ -47,7 +47,10 @@ def _cargar_clase_extractora(ruta_modulo: str) -> Optional[type[BaseExtractor]]:
 
 def _leer_csv_seguro(ruta, columnas_base: List[str]) -> pd.DataFrame:
     if ruta.exists() and ruta.stat().st_size > 0:
-        df = pd.read_csv(ruta, dtype=str).fillna("")
+        try:
+            df = pd.read_csv(ruta, dtype=str).fillna("")
+        except pd.errors.EmptyDataError:
+            return pd.DataFrame(columns=columnas_base)
         for col in columnas_base:
             if col not in df.columns:
                 df[col] = ""
