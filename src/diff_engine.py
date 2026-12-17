@@ -1,4 +1,5 @@
-import hashlib, from schema import COLUMNAS_HOMOLOGADAS, normalizar_texto
+import hashlib
+from src.schema import COLUMNAS_HOMOLOGADAS, normalizar_texto
 import pandas as pd
 from datetime import datetime
 from zoneinfo import ZoneInfo
