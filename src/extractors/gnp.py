@@ -35,46 +35,27 @@ class GNPExtractor(BaseExtractor):
                     if not nombre:
                         continue
 
-                    estado = (h.get("estado") or "").strip()
-                    municipio = (h.get("municipio") or "").strip()
-                    colonia = (h.get("colonia") or "").strip()
-                    direccion = (h.get("direccionCompleta") or h.get("calleNumero") or "").strip()
-                    cp = (h.get("cp") or "").strip()
-                    telefono = (h.get("telefonoCompleto") or h.get("telefono") or "").strip()
-
                     nivel_abrev = (h.get("nivelHospitalarioAbreviado") or "").strip()
                     nuevo_esquema = (h.get("nivelHosptilarioNuevoEsquema") or "").strip()
                     viejo_esquema = (h.get("nivelHosptilarioViejoEsquema") or "").strip()
-                    nueva_gama = (h.get("nivelHosptilarioNuevaGama") or "").strip()
+                    nivel_poliza = nivel_abrev or nuevo_esquema or viejo_esquema or "Sin especificar"
 
-                    nivel_hospitalario = nivel_abrev or nuevo_esquema or viejo_esquema or "Sin especificar"
-                    plan_o_red = " | ".join(
-                        p for p in [viejo_esquema, nuevo_esquema, nueva_gama] if p
-                    )
-
-                    sitio_web = (h.get("sitioWeb") or "").strip()
-                    if sitio_web.upper() == "NR":
-                        sitio_web = ""
+                    estado = (h.get("estado") or "").strip()
+                    municipio = (h.get("municipio") or "").strip()
+                    direccion = (h.get("direccionCompleta") or h.get("calleNumero") or "").strip()
+                    telefono = (h.get("telefonoCompleto") or h.get("telefono") or "").strip()
 
                     registros.append(
                         RegistroHospitalHomologado(
                             aseguradora=self.aseguradora,
-                            id_hospital_fuente=str(h.get("idHospital") or ""),
-                            nombre_hospital=nombre,
-                            razon_social=(h.get("razonSocial") or "").strip(),
-                            estado=estado,
-                            municipio=municipio,
-                            colonia=colonia,
-                            direccion=direccion,
-                            cp=cp,
-                            telefono=telefono,
-                            sitio_web=sitio_web,
-                            latitud=str(h.get("latitud") or ""),
-                            longitud=str(h.get("longitud") or ""),
-                            nivel_hospitalario=nivel_hospitalario,
-                            plan_o_red=plan_o_red,
-                            estatus_red="ACTIVO",
                             url_fuente=self.url_fuente,
+                            hospital_nombre_raw=nombre,
+                            nivel_poliza_original=nivel_poliza,
+                            estado_raw=estado,
+                            ciudad_municipio_raw=municipio,
+                            direccion_completa=direccion,
+                            telefono_raw=telefono,
+                            estatus_red="ACTIVO",
                         )
                     )
 
