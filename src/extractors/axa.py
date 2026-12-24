@@ -140,9 +140,9 @@ async def _extract_axa_async(
             )
         await page.wait_for_timeout(800)
 
-        await _sel_ajax(f"select[id='{PREFIX_MAIN}buscadorServiciosServicesSelect']", "29")
+        await _sel_ajax(page, f"select[id='{PREFIX_MAIN}buscadorServiciosServicesSelect']", "29")
         await _sel_ajax(
-            f"select[id='{PREFIX_HEALTH}buscadorServiciosRedSelect']", red_val, timeout=6000
+            page, f"select[id='{PREFIX_HEALTH}buscadorServiciosRedSelect']", red_val, timeout=6000
         )
 
         # 2. Catálogo de estados
