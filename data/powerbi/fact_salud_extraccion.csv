@@ -53,3 +53,12 @@
 2026-12-24,2026-12-24 10:12:37,Sura,Sura,https://www.segurossura.com.mx/red-medica/,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.sura'
 2026-12-24,2026-12-24 10:12:37,Mapfre,Mapfre,https://www.mapfre.com.mx/servicios-cliente/red-medica/hospitales/,OK,3525,4.42,
 2026-12-24,2026-12-24 10:12:37,Plan Seguro,Plan Seguro,https://directorio.planseguro.com.mx:447/Directorio/Hospitales,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.plan_seguro'
+2026-12-24,2026-12-24 10:25:17,GNP,GNP,https://www.gnp.com.mx/directorio-proveedores-medicos,OK,480,6.96,
+2026-12-24,2026-12-24 10:25:17,AXA,AXA,https://axa.mx/servicios/buscador-de-servicios,ERROR,0,7.01,_sel_ajax() missing 1 required positional argument: 'value'
+2026-12-24,2026-12-24 10:25:17,MetLife,MetLife,https://www.metlife.com.mx/tramites-y-servicios/directorio-medico/,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.metlife'
+2026-12-24,2026-12-24 10:25:17,BUPA,BUPA,https://www.bupasalud.com.mx/red-de-salud,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.bupa'
+2026-12-24,2026-12-24 10:25:17,Prevem,Prevem,https://www.prevemseguros.com.mx/directorio-medico-hospitales,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.prevem'
+2026-12-24,2026-12-24 10:25:17,La Latino,Seguros La Latino,https://solicitud.latinoseguros.com.mx/Directorio/VistaExternos/DirectorioApeEx.aspx,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.la_latino'
+2026-12-24,2026-12-24 10:25:17,Sura,Sura,https://www.segurossura.com.mx/red-medica/,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.sura'
+2026-12-24,2026-12-24 10:25:17,Mapfre,Mapfre,https://www.mapfre.com.mx/servicios-cliente/red-medica/hospitales/,OK,3525,3.83,
+2026-12-24,2026-12-24 10:25:17,Plan Seguro,Plan Seguro,https://directorio.planseguro.com.mx:447/Directorio/Hospitales,SIN_IMPLEMENTAR,0,0.0,Extractor no encontrado o abstracto en 'src.extractors.plan_seguro'
