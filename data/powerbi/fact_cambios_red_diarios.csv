@@ -479,3 +479,9 @@
 2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,CENTRO MEDICO SAN MATEO,NUEVO LEON,MONTEMORELOS,,Nivel 400 - Flexible Ambar - Nivel B,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
 2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL METROPOLITANO DEL SUR,CHIAPAS,TAPACHULA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
 2026-12-17,2026-12-17 14:39:17,ALTA_NUEVA,GNP,HOSPITAL POLICLINICA OPTIMA XALAPA,VERACRUZ,XALAPA,,Nivel 400 - Flexible Cuarzo - Nivel C,,INTERMEDIO,Hospital o nivel incorporado a la red vigente
+2026-12-24,2026-12-24 09:50:38,ALTA_NUEVA,GNP,HOSPITAL POLAR NOVA INTERMEDICA,HIDALGO,PACHUCA DE SOTO,,Nivel 300 - Flexible Indigo - Nivel B,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-24,2026-12-24 09:50:38,ALTA_NUEVA,GNP,HOSPITAL POLAR SAN JOSE,CIUDAD DE MEXICO,BENITO JUAREZ,,Nivel 300 - Flexible Indigo - Nivel C,,AMPLIO_ALTO,Hospital o nivel incorporado a la red vigente
+2026-12-24,2026-12-24 09:50:38,ALTA_NUEVA,GNP,HOSPITAL POLAR SAN PEDRO,PUEBLA,PUEBLA,,Nivel 300 - Flexible Ambar - Nivel C,,BASICO_ESENCIAL,Hospital o nivel incorporado a la red vigente
+2026-12-24,2026-12-24 09:50:38,BAJA_DETECTADA,GNP,INTERMEDICA,HIDALGO,PACHUCA DE SOTO,Nivel 300 - Flexible Indigo - Nivel B,NO_DISPONIBLE,AMPLIO_ALTO,BAJA,Ya no aparece en el directorio publicado por la aseguradora
+2026-12-24,2026-12-24 09:50:38,BAJA_DETECTADA,GNP,SANATORIO SAN JOSE,CIUDAD DE MEXICO,BENITO JUAREZ,Nivel 300 - Flexible Indigo - Nivel C,NO_DISPONIBLE,AMPLIO_ALTO,BAJA,Ya no aparece en el directorio publicado por la aseguradora
+2026-12-24,2026-12-24 09:50:38,BAJA_DETECTADA,GNP,HOSPITAL ELIPSE PUEBLA,PUEBLA,PUEBLA,Nivel 300 - Flexible Ambar - Nivel C,NO_DISPONIBLE,BASICO_ESENCIAL,BAJA,Ya no aparece en el directorio publicado por la aseguradora
