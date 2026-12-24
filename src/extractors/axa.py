@@ -154,15 +154,18 @@ async def _extract_axa_async(
                     .map(o => [o.value, o.text.trim()]) : [];
             }}"""
         )
+        print(f"[AXA DEBUG] Estados encontrados ({len(estados)}): {estados[:5]}")
 
         if estados_filtro:
             estados = [e for e in estados if e[0] in estados_filtro]
+        print(f"[AXA DEBUG] Estados tras filtro {estados_filtro}: {estados}")
 
         for st_val, st_nombre in estados:
-            await page.select_option(
+            await _sel_ajax(
+                page,
                 f"select[id='{PREFIX_HEALTH}buscadorServiciosStateHealthSelect']",
                 st_val,
-                force=True,
+                timeout=15000,
             )
             try:
                 await page.wait_for_function(
@@ -173,6 +176,7 @@ async def _extract_axa_async(
                     timeout=20000,
                 )
             except Exception:
+                print(f"[AXA DEBUG] Timeout esperando ciudades para {st_nombre} ({st_val})")
                 continue
 
             await page.wait_for_timeout(500)
@@ -184,9 +188,11 @@ async def _extract_axa_async(
                         .map(o => [o.value, o.text.trim()]) : [];
                 }}"""
             )
+            print(f"[AXA DEBUG] Ciudades para {st_nombre}: {len(ciudades)}")
 
             for ct_val, ct_nombre in ciudades:
                 await _sel_ajax(
+                    page,
                     f"select[id='{PREFIX_HEALTH}buscadorServiciosCityHealthSelect']",
                     ct_val,
                     timeout=6000,
@@ -194,6 +200,7 @@ async def _extract_axa_async(
 
                 for gama_val, gama_label in gamas_a_recorrer:
                     await _sel_ajax(
+                        page,
                         f"select[id='{PREFIX_HEALTH}buscadorServiciosGammaSelect']",
                         gama_val,
                         timeout=6000,
@@ -211,6 +218,7 @@ async def _extract_axa_async(
                     await page.wait_for_timeout(2000)
 
                     cards = await _parse_cards(page, st_nombre, ct_nombre, gama_label)
+                    nuevos = 0
                     for c in cards:
                         key = (
                             c["nombre_hospital"].upper(),
@@ -219,9 +227,16 @@ async def _extract_axa_async(
                         )
                         if key not in registro_por_clave:
                             registro_por_clave[key] = c
+                            nuevos += 1
+
+                    if cards:
+                        print(
+                            f"[AXA DEBUG] {ct_nombre} | {gama_label}: {len(cards)} tarjetas ({nuevos} nuevas)"
+                        )
 
         await browser.close()
 
+    print(f"[AXA DEBUG] Total registros únicos extraídos: {len(registro_por_clave)}")
     return list(registro_por_clave.values())
 
 
@@ -230,7 +245,7 @@ class AxaExtractor(BaseExtractor):
 
     def extraer(self) -> List[RegistroHospitalHomologado]:
         url = self.url_fuente or URL_AXA_DEFAULT
-        # Cambia estados_filtro=None
+        # Cambia estados_filtro=["9"] a None para extraer los 32 estados
         raw_cards = asyncio.run(
             _extract_axa_async(
                 url_fuente=url,
